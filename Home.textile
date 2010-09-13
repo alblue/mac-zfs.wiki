@@ -1,3 +1,1 @@
-This is a forked repository. Have a look at
-        "dustin's mac-zfs wiki":/dustin/mac-zfs
-        for more information.
+This is a forked repository from "dustin's mac-zfs wiki":/dustin/mac-zfs but note that the project homepage is at http://code.google.com/p/maczfs for more information.
