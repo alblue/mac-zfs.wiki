@@ -1,0 +1,3 @@
+This is a forked repository. Have a look at
+        "dustin's mac-zfs wiki":/dustin/mac-zfs
+        for more information.
