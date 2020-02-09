@@ -1,0 +1,7 @@
+#summary Sharing over Samba or AFP
+
+The OSX Samba server on Lion does not work with ZFS volumes. This is not a fault with MacZFS but rather the Lion server.
+
+These instructions can be useful for getting an apple file server up and running by essentially replacing the Lion support for AFP.
+
+https://github.com/joshado/liberate-applefileserver

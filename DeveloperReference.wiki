@@ -1,0 +1,17 @@
+#summary A collection of references to MacOSX kernel/fs dev
+
+= Kernel =
+
+* http://developer.apple.com/mac/library/documentation/Darwin/Conceptual/NKEConceptual/intro/intro.html
+
+= IO Kit =
+
+* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/Introduction/Intro.html
+
+= Debugging drivers =
+
+* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/DebuggingDrivers/DebuggingDrivers.html#//apple_ref/doc/uid/TP30000701-BBCFBJJI
+
+= Other =
+
+* http://osxbook.com/ is a very good book which covers earlier releases of OSx. This might be useful here; the author is also the developer behind MacFUSE http://code.google.com/p/macfuse/
